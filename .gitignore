@@ -1,0 +1,24 @@
+# Compiled Executables
+*.exe
+*.out
+*.app
+
+# Object Files and Libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+
+# Build Directories
+build/
+bin/
+obj/
+out/
+
+# IDE and System files
+.vscode/
+.idea/
+.DS_Store
+*.swp
