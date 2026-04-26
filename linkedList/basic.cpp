@@ -220,6 +220,6 @@ int main() {
         ll.printll();
     }
 
-    cout << "\nFinal cleanup (destructor will run)\n";
+    cout << "\nFinal cleanup (destructor will run)\n";   //That's it
     return 0;
 }
